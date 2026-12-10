@@ -106,7 +106,7 @@ p {
   <h3 id="Abstract">
   <h3>Abstract</h3>
   <p class="ex1">
- 
+ <pre>
 Development in electronic computer hardware have significantly improved computing capabilities, enabling the growth of artificial intelligence (AI). Semiconductor improvements have driven the evolution of 
 the Graphics Processing Unit (GPU), popularised by manufacturers like NVIDIA, which act as massive parallel processing units, allowing large amounts of data to be computed simultaneously.
 
@@ -267,7 +267,7 @@ operate safely. Furthermore, independent hardware shutdown mechanisms can discon
     Conclusion</h3>
   
     <p class="ex1">
-  <pre>
+  <pre id="Conclusion_InText">
 In conclusion, advancements in electronic engineering have improved the capabilities of AI through greater processing power, memory capacity and specialised accelerators. As a result, these developments may 
 contribute towards the development of autonomous AI, which can pose a threat to humanity as it is able to operate without human control. However, current AI lacks the intelligence required to threaten humanity
 due to hardware limitations, energy consumption and environmental issues. Therefore, advances in hardware are crucial for AI to evolve and become more intelligent. This can result in highly autonomous AI, but 
@@ -404,9 +404,9 @@ Available at: <a href="https://hai.stanford.edu/assets/files/hai_ai_index_report
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const AnalysisCount = displayWordCount("Analysis_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const ConclusionCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = AnalysisCount + ConclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
