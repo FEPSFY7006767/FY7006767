@@ -3,6 +3,42 @@
 <html>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
+ <style>
+    * {
+      font-family: Arial, sans-serif;
+      font-size: 20px;
+      text-align: center;
+      background-color: #dbeaf6;
+      color: #3A5FA9;
+    }
+
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 45px;
+}
+
+h2 { 
+  font-family: Arial, sans-serif;
+  font-size: 35px;
+}
+
+h3 {
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+  
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <style>
+  .mySlides {display:none;}
+  }
+    
+  </style>
   
   <head>
   <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
@@ -46,44 +82,6 @@
   </table>
 </style>
 
-      
-  <style>
-    * {
-      font-family: Arial, sans-serif;
-      font-size: 20px;
-      text-align: center;
-      background-color: #dbeaf6;
-      color: #3A5FA9;
-    }
-
-h1 {
-  font-family: Arial, sans-serif;
-  font-size: 45px;
-}
-
-h2 { 
-  font-family: Arial, sans-serif;
-  font-size: 35px;
-}
-
-h3 {
-  font-family: Arial, sans-serif;
-  font-size: 25px;
-}
-
-p {
-  font-family: Arial, sans-serif;
-  font-size: 20px;
-}
-  
- <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <style>
-  .mySlides {display:none;}
-  }
-    
-  </style>
-
     
         <!style for tables>
           <style>
@@ -105,7 +103,8 @@ p {
     
     
   <hr>
-  <h3 id="Abstract">Abstract</h3>
+  <div id="Abstract">
+  <h3>>Abstract</h3>
   <p class="ex1">
   <pre>
 Development in electronic computer hardware have significantly improved computing capabilities, enabling the growth of artificial intelligence (AI). Semiconductor improvements have driven the evolution of 
@@ -196,7 +195,8 @@ GPUs contain several processing cores capable of performing mathematical operati
   In Figure 1, there is a large increase in processing performance each year which demonstrates how advancements in semiconductor technology have driven the improved performance of AI systems. 
   </pre>
   </p>
-  </section>
+
+    
 
  <h4 id="Increased Computational Capability and AI development">Increased Computational Capability and AI development</h4>
   
@@ -212,7 +212,7 @@ computing infrastructure supporting AI development.
   </pre>
   </p>
 
-  </section>
+    
 
 <h4 id="Autonomous AI and Potential Existential Threats">Autonomous AI and Potential Existential Threats">Autonomous AI and Potential Existential Threats</h4>
     
@@ -230,7 +230,8 @@ The International AI Safety Report (2026) identifies a high loss of control as a
 capabilities necessary to produce such outcomes reliably. The likelihood of these scenarios also remains disputed among experts. . 
   </pre>
   </p>
-</section>
+
+    
 
  <h4 id="Physical Limitations of Computing Hardware">Physical Limitations of Computing Hardware</h4>
     
@@ -246,8 +247,9 @@ These constraints could slow the development of advanced AI, although they do no
 the possibility of future breakthroughs. 
   </pre>
   </p>
- </section>
 
+
+    
 <h4 id= Electronic Engineering Solutions and Risk Mitigation>Electronic Engineering Solutions and Risk Mitigation</h4>
     
   <p class="ex1">
@@ -257,7 +259,7 @@ security tests by red teaming, engineers can make AI systems more resistant to h
 operate safely. Furthermore, independent hardware shutdown mechanisms can disconnect an AI system from its power supply, rather than relying entirely on software commands. 
   </pre>
   </p>
-  </section>
+ 
 
 
     
@@ -402,7 +404,7 @@ Available at: <a href="https://hai.stanford.edu/assets/files/hai_ai_index_report
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction_InText");
+    const AbstractCount = displayWordCount("AbstractCount");
     const AnalysisCount = displayWordCount("Analysis_InText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
