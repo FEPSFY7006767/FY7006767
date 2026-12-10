@@ -103,7 +103,7 @@ p {
     
     
   <hr>
-  <div id="Abstract">
+  <h3 id="Abstract">
   <h3>Abstract</h3>
   <p class="ex1">
   <pre id="Abstract_InText">
@@ -118,8 +118,6 @@ This article explores whether developments in electronic engineering can contrib
 neuromorphic computing and high-density semi-conductor architecture, leading to AI systems working independently. 
  
   </pre>
-  </div>
-  <p id=abstractWordCount">
   </p>
 
 
@@ -217,7 +215,7 @@ computing infrastructure supporting AI development.
 
     
 
-<h4 id="Autonomous AI and Potential Existential Threats">Autonomous AI and Potential Existential Threats">Autonomous AI and Potential Existential Threats</h4>
+<h4 id="Autonomous AI and Potential Existential Threats">Autonomous AI and Potential Existential Threats</h4>
     
   <p class="ex1">
   <pre>
@@ -408,8 +406,6 @@ Available at: <a href="https://hai.stanford.edu/assets/files/hai_ai_index_report
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const AbstractCount = displayWordCount("Abstract_InText");
-document.getElementById("abstractWordCount").innerText =
-    "Abstract word count: " + AbstractCount;
     const AnalysisCount = displayWordCount("Analysis_InText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
