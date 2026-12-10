@@ -106,7 +106,7 @@ p {
   <div id="Abstract">
   <h3>Abstract</h3>
   <p class="ex1">
-  <pre>
+  <pre id="Abstract_InText">
 Development in electronic computer hardware have significantly improved computing capabilities, enabling the growth of artificial intelligence (AI). Semiconductor improvements have driven the evolution of 
 the Graphics Processing Unit (GPU), popularised by manufacturers like NVIDIA, which act as massive parallel processing units, allowing large amounts of data to be computed simultaneously.
 
@@ -116,6 +116,7 @@ These hardware innovations allow AI systems to perform tasks associated with hum
 
 This article explores whether developments in electronic engineering can contribute to AI becoming powerful enough to pose a threat to humanity, focusing on rapid hardware efficiency, increased autonomy, 
 neuromorphic computing and high-density semi-conductor architecture, leading to AI systems working independently. 
+  <p id=abstractWordCount"
   </pre>
   </p>
   </div>
@@ -404,7 +405,9 @@ Available at: <a href="https://hai.stanford.edu/assets/files/hai_ai_index_report
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("AbstractCount");
+    const AbstractCount = displayWordCount("Abstract_InText")
+     document.getElementById("abstractWordCount").innerText =
+    "Abstract word count: " + AbstractCount;
     const AnalysisCount = displayWordCount("Analysis_InText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
